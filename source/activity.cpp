@@ -1,8 +1,6 @@
 #include "include/activity.h"
 
-#include <ostream>
-#include <sstream>
-#include <string>
+
 
 // ---------- Activity ----------
 Activity::Activity(std::string name, int opening_time, int closing_time,

@@ -4,7 +4,8 @@
 
 #ifndef INCLUDE_ACTIVITY_H
 #define INCLUDE_ACTIVITY_H
-
+#include <ostream>
+#include <sstream>
 #include <string>
 // ---------- Activity ----------
 class Activity {
@@ -20,6 +21,9 @@ public:
     virtual ~Activity() = default;
 
     virtual std::string describe_activity() const = 0;
+    double get_cost() const {
+        return cost;
+    }
 };
 
 // ---------- Attraction ----------
