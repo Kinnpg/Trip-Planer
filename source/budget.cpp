@@ -24,8 +24,8 @@ Budget::Budget(double exchanged_budget, Currency& currency)
 double Budget::count_spendings() const{
     double spendings = 0.0;
 
-    for (const Activity& activity : activities) {
-        spendings += activity.get_cost();
+    for (const std::shared_ptr<Activity>& activity : activities) {
+        spendings += activity->get_cost();
     }
     return spendings;
 }
