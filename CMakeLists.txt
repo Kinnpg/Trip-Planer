@@ -7,7 +7,9 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_library(plan_lib
         source/plan.cpp
         include/activity.h
-        source/activity.cpp)
+        source/activity.cpp
+        include/budget.h
+        source/budget.cpp)
 target_include_directories(plan_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 
 include(FetchContent)
