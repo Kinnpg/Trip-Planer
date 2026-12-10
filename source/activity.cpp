@@ -1,7 +1,6 @@
 #include "include/activity.h"
 
 
-
 // ---------- Activity ----------
 Activity::Activity(std::string name, int opening_time, int closing_time,
     double cost, std::string description)

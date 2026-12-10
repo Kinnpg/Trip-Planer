@@ -7,6 +7,7 @@
 #include <ostream>
 #include <sstream>
 #include <string>
+
 // ---------- Activity ----------
 class Activity {
 public:
@@ -23,6 +24,9 @@ public:
     virtual std::string describe_activity() const = 0;
     double get_cost() const {
         return cost;
+    }
+    int get_opening_time() const {
+        return opening_time;
     }
 };
 

@@ -9,7 +9,9 @@ add_library(plan_lib
         include/activity.h
         source/activity.cpp
         include/budget.h
-        source/budget.cpp)
+        source/budget.cpp
+        include/timetable.h
+        source/timetable.cpp)
 target_include_directories(plan_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 
 include(FetchContent)
