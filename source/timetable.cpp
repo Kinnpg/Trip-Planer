@@ -18,7 +18,6 @@ void Timetable::sort_by_time() {
             return a->get_opening_time() < b->get_opening_time();
         }
     );
-    //rozklad:
     //B – 09:00
     //C – 12:00
     //A – 14:00
