@@ -19,7 +19,7 @@ public:
     Timetable(int opening, int closing);
 
     void add_activity(const std::shared_ptr<Activity>& activity);
-
+    void display_activities() const;
     void sort_by_time();
 };
 

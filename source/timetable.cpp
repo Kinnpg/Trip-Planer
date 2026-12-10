@@ -1,7 +1,8 @@
 
 #include "include/timetable.h"
-#include <algorithm>
 #include "include/activity.h"
+#include <algorithm>
+#include <iostream>
 
 
 Timetable::Timetable(int opening, int closing)
@@ -10,7 +11,11 @@ Timetable::Timetable(int opening, int closing)
 void Timetable::add_activity(const std::shared_ptr<Activity>& activity) {
     activities.push_back(activity);
 }
-
+void Timetable::display_activities() const {
+    for (const auto& activity : activities) {
+        std::cout << activity->describe_activity() << std::endl;
+    }
+}
 void Timetable::sort_by_time() {
 
     std::sort(activities.begin(), activities.end(),
