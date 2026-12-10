@@ -101,3 +101,5 @@ classDiagram
     Timetable o-- Activity
     Timetable o--Transport
 ```
+## LLM implementation
+Tests in tests.cpp were created with LLM - ChatGPT.

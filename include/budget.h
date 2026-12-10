@@ -4,6 +4,7 @@
 
 #include <string>
 #include <vector>
+#include <memory>
 #include "include/activity.h"
 
 // ---------- Currency ----------
@@ -26,8 +27,8 @@ class Budget {
 public:
     double exchanged_budget;
     Currency& currency;
-    // Activity is abstract, so pointers (aggregation: Budget doesn't own them)
-    std::vector<Activity> activities;
+    
+    std::vector<std::shared_ptr<Activity>> activities;
     //std::vector<Currency> currencies;
 
     Budget(double exchanged_budget, Currency& currency);
