@@ -15,7 +15,7 @@ Attraction::Attraction(std::string name, int opening_time, int closing_time,
 
 std::string Attraction::describe_activity() const {
     std::ostringstream oss;
-    oss << 'Attraction' << name << 'costs' << cost << 'zlotych' << rating << 'stars' << std::endl;
+    oss << "Attraction " << name << " costs " << cost << " zlotych " << rating << " stars " << std::endl;
     return oss.str();
 }
 // ---------- Food ----------
@@ -27,7 +27,7 @@ Food::Food(std::string name, int opening_time, int closing_time,
 
 std::string Food::describe_activity() const {
     std::ostringstream oss;
-    oss << 'Food' << name << 'cuisine' << cuisine << 'type' << type << 'costs' << cost << 'zlotych' << std::endl;
+    oss << "Food " << name << " cuisine " << cuisine << " type " << type << " costs " << cost << " zlotych " << std::endl;
     return oss.str();
 }
 
@@ -40,7 +40,7 @@ Hotel::Hotel(std::string name, int opening_time, int closing_time,
 
 std::string Hotel::describe_activity() const {
     std::ostringstream oss;
-    oss << 'Hotel' << name << nights << 'nights' << 'costs' << cost << 'zlotych' << stars << 'stars' << std::endl;
+    oss << " Hotel " << name << nights << " nights " << " costs " << cost << " zlotych " << stars << " stars " << std::endl;
     return oss.str();
 }
 
@@ -50,7 +50,7 @@ Transport::Transport(std::string vehicle, double cost, double duration)
 
 std::string Transport::describe_transport() const {
     std::ostringstream oss;
-    oss << 'Transport' << vehicle << 'duration' << duration << 'costs' << cost << 'zlotych' << std::endl;
+    oss << " Transport " << vehicle << " duration " << duration << " costs " << cost << " zlotych " << std::endl;
     return oss.str();
 }
 
