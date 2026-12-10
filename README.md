@@ -64,11 +64,11 @@ classDiagram
 
     class Budget {
         +double exchanged_budget
-        +double spendings
-        +vector~Activity~ activities
-        +vector~Currency~ currencies
+        +Currency& currency
+        +vector~shared_ptr~Activity~~ activities
 
         +count_spendings() double
+        +count_balance() double
         +describe_budget() string
     }
 
@@ -78,13 +78,15 @@ classDiagram
         +string currency
 
         +exchange() double
+        +get_wallet() double
         +describe_currency() string
     }
     class Timetable {
-        +vector~Activity~
+        +vector~shared_ptr~Activity~~ activities
         +vector~Transport~
-        
-        +sort_by_time() : vector<string>
+
+        +add_activity(const shared_ptr~Activity~& activity) void
+        +sort_by_time() void
     }
     class SaveFile {
         +string file_name
@@ -95,11 +97,10 @@ classDiagram
     Activity <|-- Attraction
     Activity <|-- Food
     Activity <|-- Hotel
-    Budget o-- Activity
-    Budget o-- Currency
-    Budget o-- Transport
-    Timetable o-- Activity
-    Timetable o--Transport
+    Budget --> "1" Currency : currency
+    Budget --> "*" Activity : activities
+    Timetable "1" o-- "*" Activity : activities %%agregacja
+    Timetable o--Transport %% TODO: do zmiany
 ```
 ## LLM implementation
 Tests in tests.cpp were created with LLM - ChatGPT.
